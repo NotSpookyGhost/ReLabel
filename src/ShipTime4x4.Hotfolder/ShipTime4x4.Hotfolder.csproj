@@ -19,7 +19,7 @@
     <PackageReference Include="bblanchon.PDFium.Win32" Version="158.0.8125" />
     <PackageReference Include="SkiaSharp" Version="4.154.0" />
     <PackageReference Include="SkiaSharp.NativeAssets.Win32" Version="4.154.0" />
-    <PackageReference Include="TesseractOCR" Version="5.5.2" />
+    <PackageReference Include="TesseractOCR" Version="5.5.5" />
   </ItemGroup>
   <ItemGroup>
     <None Include="tessdata\eng.traineddata" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
