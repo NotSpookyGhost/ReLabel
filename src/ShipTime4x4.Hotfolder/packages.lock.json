@@ -41,9 +41,9 @@
       },
       "TesseractOCR": {
         "type": "Direct",
-        "requested": "[5.5.8, )",
-        "resolved": "5.5.8",
-        "contentHash": "lTjeChA2KWuShEJl7TeAiKOpZ1eTP4G7+TKye6t1QF1nxVDSvcAL7DLrGVp4barMENCMkW5G19KdbwfitR4ySA==",
+        "requested": "[5.5.11, )",
+        "resolved": "5.5.11",
+        "contentHash": "NCiZRbxQDbG4Pxzcp7pP+0Q9r003Ql3lfPqq9eQ2cenGqkE9x0Q8dLbXIKrfLvt1Nvgks+oL7zSnLFaJbUvb/Q==",
         "dependencies": {
           "Microsoft.Extensions.Logging.Abstractions": "11.0.1",
           "Microsoft.Extensions.ObjectPool": "11.0.1"
@@ -120,9 +120,9 @@
       },
       "TesseractOCR": {
         "type": "Direct",
-        "requested": "[5.5.8, )",
-        "resolved": "5.5.8",
-        "contentHash": "lTjeChA2KWuShEJl7TeAiKOpZ1eTP4G7+TKye6t1QF1nxVDSvcAL7DLrGVp4barMENCMkW5G19KdbwfitR4ySA==",
+        "requested": "[5.5.11, )",
+        "resolved": "5.5.11",
+        "contentHash": "NCiZRbxQDbG4Pxzcp7pP+0Q9r003Ql3lfPqq9eQ2cenGqkE9x0Q8dLbXIKrfLvt1Nvgks+oL7zSnLFaJbUvb/Q==",
         "dependencies": {
           "Microsoft.Extensions.Logging.Abstractions": "11.0.1",
           "Microsoft.Extensions.ObjectPool": "11.0.1"
