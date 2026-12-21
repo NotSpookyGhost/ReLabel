@@ -15,7 +15,7 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\ShipTime4x4.Core\ShipTime4x4.Core.csproj" />
-    <PackageReference Include="PDFtoImage" Version="6.0.0" />
+    <PackageReference Include="PDFtoImage" Version="6.1.0" />
     <PackageReference Include="bblanchon.PDFium.Win32" Version="161.0.8206" />
     <PackageReference Include="SkiaSharp" Version="4.159.0" />
     <PackageReference Include="SkiaSharp.NativeAssets.Win32" Version="4.159.0" />
